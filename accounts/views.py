@@ -12,3 +12,7 @@ class UserDetailView(generics.RetrieveAPIView):
     permission_classes = [permissions.IsAdminUser]
     queryset = User.objects.all()
     serializer_class = UserSerializer
+
+class LogInView(generics.RetrieveAPIView):
+    permission_classes = [permissions.IsAuthenticated]
+    
