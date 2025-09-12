@@ -19,7 +19,7 @@ class Employee(models.Model):
     deductions = models.DecimalField(max_digits=10, decimal_places=2, default=0)
 
     def __str__(self):
-        return self.name
+        return f"{self.first_name} {self.last_name}"
 
 
 class Payroll(models.Model):
